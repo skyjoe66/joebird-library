@@ -30,6 +30,9 @@
     "model": "gpt-image-2",
     "source": "generated"
   },
+  "birds/dryobates-pubescens.png": {
+    "source": "generated"
+  },
   "birds/dryocopus-pileatus.png": {
     "source": "generated"
   },
@@ -82,6 +85,9 @@
   "birds/strix-varia.png": {
     "from": "a JoeBird frame",
     "model": "GPT-Image-2.5 Sunburst",
+    "source": "generated"
+  },
+  "birds/thryothorus-ludovicianus.png": {
     "source": "generated"
   },
   "birds/vireo-flavifrons.png": {

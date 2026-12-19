@@ -63,6 +63,13 @@
         "source": "generated"
       }
     ],
+    "dryobates-pubescens": [
+      {
+        "file": "birds/dryobates-pubescens.png",
+        "sha256": "a44f671612d6afb83bc779d284afff02473d8a4ea7db568ebc1cabbef0b41b6f",
+        "source": "generated"
+      }
+    ],
     "dryocopus-pileatus": [
       {
         "file": "birds/dryocopus-pileatus.png",
@@ -158,6 +165,13 @@
       {
         "file": "birds/strix-varia.png",
         "sha256": "936230b00c912bacb9dba746c502c214578cfbf0f4627341f92d6c4ccca1aee1",
+        "source": "generated"
+      }
+    ],
+    "thryothorus-ludovicianus": [
+      {
+        "file": "birds/thryothorus-ludovicianus.png",
+        "sha256": "705d6037cd77038d717f02095a8432dcaa2da8ff5f535de75f2da2008c34634d",
         "source": "generated"
       }
     ],
