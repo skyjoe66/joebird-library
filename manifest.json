@@ -53,10 +53,40 @@
   "birds/passerina-ciris.png": {
     "source": "generated"
   },
+  "birds/piranga-rubra.png": {
+    "from": "a JoeBird frame",
+    "model": "GPT-Image-2.5 Sunburst",
+    "source": "generated"
+  },
   "birds/poecile-carolinensis.png": {
     "source": "generated"
   },
+  "birds/polioptila-caerulea.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2",
+    "source": "generated"
+  },
+  "birds/setophaga-americana.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2.5-flare",
+    "source": "generated"
+  },
+  "birds/setophaga-pinus.png": {
+    "from": "a JoeBird frame",
+    "model": "GPT-Image-2.5 Sunburst",
+    "source": "generated"
+  },
   "birds/sialia-sialis.png": {
+    "source": "generated"
+  },
+  "birds/strix-varia.png": {
+    "from": "a JoeBird frame",
+    "model": "GPT-Image-2.5 Sunburst",
+    "source": "generated"
+  },
+  "birds/vireo-flavifrons.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2",
     "source": "generated"
   },
   "birds/vireo-griseus.png": {

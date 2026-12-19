@@ -112,6 +112,13 @@
         "source": "generated"
       }
     ],
+    "piranga-rubra": [
+      {
+        "file": "birds/piranga-rubra.png",
+        "sha256": "0c82fd64599128499e568eac4b9fee36ec974dbf8c26495fa565a2fba4838e55",
+        "source": "generated"
+      }
+    ],
     "poecile-carolinensis": [
       {
         "file": "birds/poecile-carolinensis.png",
@@ -119,10 +126,45 @@
         "source": "generated"
       }
     ],
+    "polioptila-caerulea": [
+      {
+        "file": "birds/polioptila-caerulea.png",
+        "sha256": "ef098294a91c78d8e15cc33c84318ce260bd3983d0b3d566d8f31d943f7c29fa",
+        "source": "generated"
+      }
+    ],
+    "setophaga-americana": [
+      {
+        "file": "birds/setophaga-americana.png",
+        "sha256": "e31e4931bb201fbe6dcd77a006a1f168fdabde92fc11d7e1d18983701980ea15",
+        "source": "generated"
+      }
+    ],
+    "setophaga-pinus": [
+      {
+        "file": "birds/setophaga-pinus.png",
+        "sha256": "2c36a886a1bf1c88c9b2285958a4d30ec13cc1eaad4742fa2e090f4f2cb2d11d",
+        "source": "generated"
+      }
+    ],
     "sialia-sialis": [
       {
         "file": "birds/sialia-sialis.png",
         "sha256": "ee2a0dcbf71fe17e40ab7ca31bb818de328da6ecf3c24280579034e82916d9ec",
+        "source": "generated"
+      }
+    ],
+    "strix-varia": [
+      {
+        "file": "birds/strix-varia.png",
+        "sha256": "936230b00c912bacb9dba746c502c214578cfbf0f4627341f92d6c4ccca1aee1",
+        "source": "generated"
+      }
+    ],
+    "vireo-flavifrons": [
+      {
+        "file": "birds/vireo-flavifrons.png",
+        "sha256": "56781ad8f06e91f5c3ecc7f62e3b2c27685518ac816aadcd25b16eafcb232eca",
         "source": "generated"
       }
     ],
