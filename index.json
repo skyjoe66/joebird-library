@@ -77,6 +77,13 @@
         "source": "generated"
       }
     ],
+    "elanoides-forficatus": [
+      {
+        "file": "birds/elanoides-forficatus.png",
+        "sha256": "afc5dba63eb86d1daf8d2849fa32f2914867904681848193d2e78f14ca26384a",
+        "source": "generated"
+      }
+    ],
     "haemorhous-mexicanus": [
       {
         "file": "birds/haemorhous-mexicanus.png",
@@ -158,6 +165,13 @@
       {
         "file": "birds/sialia-sialis.png",
         "sha256": "ee2a0dcbf71fe17e40ab7ca31bb818de328da6ecf3c24280579034e82916d9ec",
+        "source": "generated"
+      }
+    ],
+    "sitta-pusilla": [
+      {
+        "file": "birds/sitta-pusilla.png",
+        "sha256": "5db271f8f6c8b55f4c153a2186d015d55df44e99658e683ba897cfca4aae0dc8",
         "source": "generated"
       }
     ],

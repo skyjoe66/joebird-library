@@ -36,6 +36,11 @@
   "birds/dryocopus-pileatus.png": {
     "source": "generated"
   },
+  "birds/elanoides-forficatus.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2.5-sunburst",
+    "source": "generated"
+  },
   "birds/haemorhous-mexicanus.png": {
     "source": "generated"
   },
@@ -80,6 +85,11 @@
     "source": "generated"
   },
   "birds/sialia-sialis.png": {
+    "source": "generated"
+  },
+  "birds/sitta-pusilla.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2.5-sunburst",
     "source": "generated"
   },
   "birds/strix-varia.png": {
