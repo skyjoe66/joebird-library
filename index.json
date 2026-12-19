@@ -14,6 +14,13 @@
         "source": "generated"
       }
     ],
+    "aramus-guarauna": [
+      {
+        "file": "birds/aramus-guarauna.png",
+        "sha256": "987c6ea5fac3336343ac201f6e660f09c83a1749527202cbcab92991220afd0b",
+        "source": "generated"
+      }
+    ],
     "ardea-alba": [
       {
         "file": "birds/ardea-alba.png",
