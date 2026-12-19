@@ -1,0 +1,80 @@
+name: automerge
+
+# A frame that can push here opens its pull request from a branch of this
+# repository. Those are merged without anyone pressing a button, as long as the
+# pull request only adds plates: birds/<key>.png and birds/<key>.json, nothing
+# else, nothing changed, nothing removed. A pull request from a fork never gets
+# here - its token is read-only and the job is skipped - so it still waits for
+# the owner.
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  automerge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository
+      && !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - name: only added plates
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" \
+            --jq '.[] | "\(.status)\t\(.filename)"' > "$RUNNER_TEMP/files.tsv"
+          cat "$RUNNER_TEMP/files.tsv"
+          [ -s "$RUNNER_TEMP/files.tsv" ] || { echo "::error::empty pull request"; exit 1; }
+          bad=$(grep -Ev $'^added\tbirds/[a-z0-9]+(-[a-z0-9]+)*\\.(png|json)$' "$RUNNER_TEMP/files.tsv" || true)
+          if [ -n "$bad" ]; then
+            echo "::error::not only new plates under birds/ - left for the owner"
+            echo "$bad"
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: plates are PNG, sidecars are JSON
+        run: |
+          cut -f2 "$RUNNER_TEMP/files.tsv" | while read -r f; do
+            case "$f" in
+              *.png) head -c 8 "$f" | od -An -c | grep -q 'P   N   G' || { echo "::error::$f is not a PNG"; exit 1; } ;;
+              *.json) python3 -c 'import json,sys; assert isinstance(json.load(open(sys.argv[1])), dict)' "$f" || { echo "::error::$f is not a JSON object"; exit 1; } ;;
+            esac
+          done
+
+      - name: merge
+        run: gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --merge --delete-branch
+
+      # A merge made with the workflow's own token does not start the index
+      # workflow, so the rebuild happens here.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Several frames' plates can merge within seconds of each other, so the
+      # push is retried on top of whatever landed meanwhile.
+      - name: rebuild the index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 tools/build_index.py
+            git add manifest.json index.json
+            if git diff --cached --quiet; then echo "index unchanged"; exit 0; fi
+            git commit -q -m "index: rebuild after $(git log -1 --format=%h)"
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "main moved; retrying ($attempt)"
+            sleep $((attempt * 3))
+          done
+          echo "::error::could not push the rebuilt index"
+          exit 1

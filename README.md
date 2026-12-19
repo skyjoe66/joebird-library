@@ -33,8 +33,11 @@ Any repository with the same layout works in its place.
 ## Contributing a bird
 
 Your frame already made it; put it where the next frame can find it. There
-are two ways, and they end in the same place: a pull request here, which the
-library's owner looks at and merges.
+are two ways, and they end in the same place: a pull request here. One opened
+from a branch of this repository - by a frame whose GitHub account can push
+here - is merged by the `automerge` workflow as soon as it is opened, provided
+it only adds plates under `birds/`. One from a fork waits for the library's
+owner to look at it and merge it.
 
 ### From the frame (automatic)
 
