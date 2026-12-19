@@ -74,6 +74,11 @@
     "model": "gpt-image-2",
     "source": "generated"
   },
+  "birds/quiscalus-major.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2.5-sunburst",
+    "source": "generated"
+  },
   "birds/setophaga-americana.png": {
     "from": "a JoeBird frame",
     "model": "gpt-image-2.5-flare",

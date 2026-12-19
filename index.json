@@ -147,6 +147,13 @@
         "source": "generated"
       }
     ],
+    "quiscalus-major": [
+      {
+        "file": "birds/quiscalus-major.png",
+        "sha256": "949ba800f3b0a5dbcf98b4bfef7009c1d1c3aecfcdc04940ce4e8453cb40657e",
+        "source": "generated"
+      }
+    ],
     "setophaga-americana": [
       {
         "file": "birds/setophaga-americana.png",
