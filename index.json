@@ -161,6 +161,13 @@
         "source": "generated"
       }
     ],
+    "regulus-satrapa": [
+      {
+        "file": "birds/regulus-satrapa.png",
+        "sha256": "fde259f8b9c0e8dd6f6046d7b0f631ac17247085bc18284ac8258590f356d421",
+        "source": "generated"
+      }
+    ],
     "setophaga-americana": [
       {
         "file": "birds/setophaga-americana.png",
