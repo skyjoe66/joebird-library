@@ -42,6 +42,13 @@
         "source": "generated"
       }
     ],
+    "bubo-virginianus": [
+      {
+        "file": "birds/bubo-virginianus.png",
+        "sha256": "ca1a32c71fa5d80e59341f868b3c3151db00a646c803b8f25c2a0764d40c12c7",
+        "source": "generated"
+      }
+    ],
     "buteo-lineatus": [
       {
         "file": "birds/buteo-lineatus.png",

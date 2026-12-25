@@ -21,6 +21,11 @@
   "birds/baeolophus-bicolor.png": {
     "source": "generated"
   },
+  "birds/bubo-virginianus.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2.6-sunburst",
+    "source": "generated"
+  },
   "birds/buteo-lineatus.png": {
     "source": "generated"
   },
