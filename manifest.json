@@ -66,6 +66,11 @@
   "birds/passerina-ciris.png": {
     "source": "generated"
   },
+  "birds/pipilo-erythrophthalmus.png": {
+    "from": "a JoeBird frame",
+    "model": "gpt-image-2.6-sunburst",
+    "source": "generated"
+  },
   "birds/piranga-rubra.png": {
     "from": "a JoeBird frame",
     "model": "GPT-Image-2.5 Sunburst",

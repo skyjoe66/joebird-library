@@ -133,6 +133,13 @@
         "source": "generated"
       }
     ],
+    "pipilo-erythrophthalmus": [
+      {
+        "file": "birds/pipilo-erythrophthalmus.png",
+        "sha256": "86d4d8a70830933d111204dceb50890137c7e51d271d49947ea1ee145a8fb869",
+        "source": "generated"
+      }
+    ],
     "piranga-rubra": [
       {
         "file": "birds/piranga-rubra.png",
